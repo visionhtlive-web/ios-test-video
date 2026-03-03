@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Test iOS Video</title>
+
+<style>
+body {
+    background: #111;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+.video-wrapper {
+    position: relative;
+    display: inline-block;
+    max-width: 100%;
+}
+
+video {
+    width: 100%;
+    max-width: 600px;
+}
+
+.video-logo {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    width: 80px;
+    opacity: 0.8;
+    z-index: 10;
+    pointer-events: none;
+}
+</style>
+</head>
+
+<body>
+
+<h2 style="color:white;">Test Logo Overlay iOS</h2>
+
+<div class="video-wrapper">
+    <video controls playsinline webkit-playsinline muted>
+        <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+    </video>
+
+    <img src="https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg" class="video-logo">
+</div>
+
+</body>
+</html>
